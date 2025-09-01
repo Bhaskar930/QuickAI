@@ -1,7 +1,7 @@
 
 import { Route, Routes } from "react-router-dom"
 import Home from "./Pages/Home"
-import LayOut from "./Pages/Layout"
+import Layout from "./Pages/Layout"
 import Dashboard from "./Pages/Dashboard"
 import WriteArticle from "./Pages/WriteArticle"
 import BlogTitle from "./Pages/BlogTitle"
@@ -25,7 +25,7 @@ const App = () => {
       <Toaster/>
       <Routes>
         <Route path="/" element={<Home/>}/>
-         <Route path="/ai" element={<LayOut/>}>
+         <Route path="/ai" element={<Layout/>}>
          <Route index element={<Dashboard/>}/>
          <Route path="write-article" element={<WriteArticle/>}/>
          <Route path="blog-titles" element={<BlogTitle/>}/>
