@@ -1,7 +1,7 @@
 
 import { Route, Routes } from "react-router-dom"
 import Home from "./Pages/Home"
-import LayOut from "./Pages/LayOut"
+import LayOut from "./Pages/Layout"
 import Dashboard from "./Pages/Dashboard"
 import WriteArticle from "./Pages/WriteArticle"
 import BlogTitle from "./Pages/BlogTitle"
