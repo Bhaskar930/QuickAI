@@ -1,0 +1,44 @@
+
+import { Route, Routes } from "react-router-dom"
+import Home from "./Pages/Home"
+import LayOut from "./Pages/LayOut"
+import Dashboard from "./Pages/Dashboard"
+import WriteArticle from "./Pages/WriteArticle"
+import BlogTitle from "./Pages/BlogTitle"
+import Generateimages from "./Pages/Generateimages"
+import RemoveBackground from "./Pages/RemoveBackground"
+import RemoveObject from "./Pages/RemoveObject"
+import ReviewResume from "./Pages/ReviewResume"
+import Community from "./Pages/Community"
+import { useAuth } from "@clerk/clerk-react"
+import { useEffect } from "react"
+import {Toaster}from 'react-hot-toast'
+
+
+
+const App = () => {
+  
+
+  
+  return (
+    <div>
+      <Toaster/>
+      <Routes>
+        <Route path="/" element={<Home/>}/>
+         <Route path="/ai" element={<LayOut/>}>
+         <Route index element={<Dashboard/>}/>
+         <Route path="write-article" element={<WriteArticle/>}/>
+         <Route path="blog-titles" element={<BlogTitle/>}/>
+         <Route path="generate-images" element={<Generateimages/>}/>
+         <Route path="remove-background" element={<RemoveBackground/>}/>
+         <Route path="remove-object" element={<RemoveObject/>}/>
+         <Route path="review-resume" element={<ReviewResume/>}/>
+         <Route path="community" element={<Community/>}/>
+
+         </Route>
+      </Routes>
+    </div>
+  )
+}
+
+export default App
